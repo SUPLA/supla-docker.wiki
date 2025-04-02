@@ -23,19 +23,22 @@ You can check your current architecture with `uname -m` command.
 
 Based on the version of your Docker, you might need to replace `docker compose` with `docker-compose` (with hyphen) below. After the upgrade, only `docker compose` (as a plugin) will be used.
 
-1. Create a database backup. Store it in a safe place.
+1. Make sure the current instance is running. Create a database backup. Store it in a safe place.
    ```
-   TODO
+   ./supla-docker/supla.sh backup
    ```
 2. Stop and remove the containers.
    ```
-   docker compose down
+   cd supla-docker && docker compose down
    ```
 3. OPTIONAL BUT RECOMMENDED: If you stick with your system (i.e. it meets the requirements described above), you can free up space taken by previous containers with the following command.
    ```
    docker system prune -fa
    ``` 
 4. Rename current `supla-docker` to `supla-docker-old`.
+   ```
+   mv supla-docker supla-docker-old
+   ```
 5. Clone the repository again while NOT being inside the supla-docker-old.
    ```
    git clone https://github.com/SUPLA/supla-docker.git
