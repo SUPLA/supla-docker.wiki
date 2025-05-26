@@ -19,6 +19,10 @@ The current recommended OS for running SUPLA containers is 'x86_64' / 'amd64' or
 
 You can check your current architecture with `uname -m` command.
 
+Regarding proxy and Let's Encrypt certificates, we now recommend using [Nginx Proxy Manager](https://nginxproxymanager.com/), as you may also read in the installation instructions. Changing the proxy is not required.
+
+New installations on x32 architectures will fail.
+
 # How to upgrade
 
 Based on the version of your Docker, you might need to replace `docker compose` with `docker-compose` (with hyphen) below. After the upgrade, only `docker compose` (as a plugin) will be used.
