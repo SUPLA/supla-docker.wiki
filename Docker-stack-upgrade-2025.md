@@ -51,7 +51,7 @@ Based on the version of your Docker, you might need to replace `docker compose` 
    ```
    ./supla-docker/supla.sh
    ```
-7. Review the settings in `./supla-docker/.env` file. Make necessary changes to match the old configuration (domain, ports, MQTT settings, enable proxy if used before). Make sure that `FIRST_USER_EMAIL` and `FIRST_USER_PASSWORD` are **NOT** defined in the `.env` file.
+7. Review the settings in `./supla-docker/.env` file. Make necessary changes to match the old configuration (domain, ports, MQTT settings, enable proxy if used before). Make sure that `FIRST_USER_EMAIL` and `FIRST_USER_PASSWORD` are **NOT** defined in the `.env` file. Also leave the `DB_PASSWORD` and `SECRET` with new generated values.
 8. Start fresh SUPLA app. It can take a few minutes to settle down.
    ```
    ./supla-docker/supla.sh start
