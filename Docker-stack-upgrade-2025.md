@@ -51,14 +51,13 @@ Based on the version of your Docker, you might need to replace `docker compose` 
    ```
    ./supla-docker/supla.sh
    ```
-7. Review the settings in `./supla-docker/.env` file. Make necessary changes to match the old configuration (domain, ports, MQTT settings, enable proxy if used before).
-8. Make sure that `FIRST_USER_EMAIL` and `FIRST_USER_PASSWORD` are **NOT** defined in the `.env` file.
-9. Start fresh SUPLA app. It can take a few minutes to settle down.
+7. Review the settings in `./supla-docker/.env` file. Make necessary changes to match the old configuration (domain, ports, MQTT settings, enable proxy if used before). Make sure that `FIRST_USER_EMAIL` and `FIRST_USER_PASSWORD` are **NOT** defined in the `.env` file.
+8. Start fresh SUPLA app. It can take a few minutes to settle down.
    ```
    ./supla-docker/supla.sh start
    ```
-10. Make sure it works, i.e. you can visit the SUPLA Cloud homepage and the services claim they are running with `docker ps`.
-11. Copy and restore the database backup. Replace the `***` below with actual dump filename.
+9. Make sure it works, i.e. you can visit the SUPLA Cloud homepage and the services claim they are running with `docker ps`.
+10. Copy and restore the database backup. Replace the `***` below with actual dump filename.
    ```   
    cp supla-docker-old/var/backups/supla***.sql.gz supla-docker/var/backups/supla_backup_2025.sql.gz
    gunzip supla-docker/var/backups/supla_backup_2025.sql.gz
@@ -66,12 +65,12 @@ Based on the version of your Docker, you might need to replace `docker compose` 
    source .env
    cat var/backups/supla_bakup_2025.sql | docker compose exec -T supla-db mariadb -u supla --password="${DB_PASSWORD}" supla
    ```
-12. Restart the application.
+11. Restart the application.
    ```
    ./supla-docker/supla.sh restart
    ```
-13. Enter the application. Make sure that everything works. Try to connect with phone and switch some device etc.
-14. Delete the old `supla-docker-old` directory.
+12. Enter the application. Make sure that everything works. Try to connect with phone and switch some device etc.
+13. Delete the old `supla-docker-old` directory.
    ```
    rm -fr supla-docker-old
    ```
