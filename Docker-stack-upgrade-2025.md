@@ -63,7 +63,7 @@ Based on the version of your Docker, you might need to replace `docker compose` 
    gunzip supla-docker/var/backups/supla_backup_2025.sql.gz
    cd supla-docker
    source .env
-   cat var/backups/supla_bakup_2025.sql | docker compose exec -T supla-db mariadb -u supla --password="${DB_PASSWORD}" supla
+   cat var/backups/supla_backup_2025.sql | docker compose exec -T supla-db mariadb -u supla --password="${DB_PASSWORD}" supla
    ```
 11. Restart the application.
    ```
