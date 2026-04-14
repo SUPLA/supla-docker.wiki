@@ -8,7 +8,7 @@
 | `PORT_HTTP` | `80` | HTTP port to expose when working in standalone mode. |
 | `PORT_HTTPS` | `443` | HTTPS port to expose when working in standalone mode. |
 | `DB_PASSWORD` | n/a | Database password used for both database initialization during the first run and connection. |
-| `DB_IMAGE` | `mariadb:11.8.1` | Database container to user. |
+| `DB_IMAGE` | `mariadb:11.8.2` | Database container to user. |
 
 
 ## Required variables
