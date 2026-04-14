@@ -1,11 +1,10 @@
-
 ## Required variables
 
 | Variable | Description |
 |----------|-------------|
 | `APP_ENV` | The application environment. Must be set to `prod` in deployment. See more at [Configuring Symfony](https://symfony.com/doc/current/configuration.html#selecting-the-active-environment). |
 | `APP_DEBUG` | Whether to enable debug mode or not. Must be set to `0` in deployment. |
-| `APP_SECRET` | Random, at least 32-chars, at best 64-charts length secret for the application. Must be set in deployment. You may generate it with `openssl rand -hex 32`. |
+| `APP_SECRET` | Random, at least 32-chars, at best 64-chars length secret for the application. Must be set in deployment. You may generate it with `openssl rand -hex 32`. |
 | `DATABASE_URL` | Database connection string. Example: `mysql://root:php@127.0.0.1:3306/supla?serverVersion=mariadb-11.7.2&charset=utf8mb4`. |
 | `SUPLA_HOST_ADDRESS` | Host (and possibly port) where SUPLA Cloud is running. E.g. `svr44.supla.org` or `mycloudinstance.local:8080`. |
 | `MAILER_DSN` | Mailer DSN connection string.<br> For Gmail as a transport, use: `gmail://username:password@localhost`<br>For a generic SMTP server, use: `smtp://localhost:25?encryption=&auth_mode=`<br>With username and password, use: `smtp://username:password@localhost:25?encryption=&auth_mode=` |
@@ -21,6 +20,7 @@
 | `GOOGLE_RECAPTCHA_SITE_KEY` | "" (empty) | Public site key for Google reCAPTCHA. Must be set in deployment if you want to use reCAPTCHA. |
 | `GOOGLE_RECAPTCHA_SECRET` | "" (empty) | Secret key for Google reCAPTCHA. Must be set in deployment if you want to use reCAPTCHA. |
 | `SUPLA_ACCOUNTS_REGISTRATION_ENABLED` | true | Whether accounts registration is enabled or not. Use `true` or `false`. |
+| `SUPLA_TOKEN_LIFETIME_WEBAPP` | 1200 | Duration in seconds for which access tokens are valid for web applications (the session length). |
 | `SUPLA_ACT_AS_BROKER_CLOUD` | false | Whether the server should work as an official broker. Use `true` or `false`. |
 | `SUPLA_API_RATE_LIMIT_ENABLED` | true | Whether to enable API rate limiting. Use `true` or `false`. |
 | `SUPLA_API_RATE_LIMIT_GLOBAL_LIMIT` | 320/60 | Global limit for API requests (if used). Use format `requests/seconds`. |
