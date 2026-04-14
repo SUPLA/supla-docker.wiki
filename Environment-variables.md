@@ -1,9 +1,22 @@
+## Docker specific variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `SUPLA_FIRST_USER_EMAIL` | "" (empty) | E-mail address of the first user that should be created when the SUPLA Cloud starts for the first time. |
+| `SUPLA_FIRST_USER_PASSWORD` | "" (empty) | Password of the first user that should be created when the SUPLA Cloud starts for the first time. |
+| `VOLUME_DATA` | `./var` | Where to store SUPLA Cloud's data. |
+| `PORT_HTTP` | `80` | HTTP port to expose when working in standalone mode. |
+| `PORT_HTTPS` | `443` | HTTPS port to expose when working in standalone mode. |
+| `DB_PASSWORD` | n/a | Database password used for both database initialization during the first run and connection. |
+| `DB_IMAGE` | `mariadb:11.8.1` | Database container to user. |
+
+
 ## Required variables
 
 | Variable | Description |
 |----------|-------------|
-| `APP_ENV` | The application environment. Must be set to `prod` in deployment. See more at [Configuring Symfony](https://symfony.com/doc/current/configuration.html#selecting-the-active-environment). |
-| `APP_DEBUG` | Whether to enable debug mode or not. Must be set to `0` in deployment. |
+| `APP_ENV` | The application environment. Must be set to `prod` in deployment (default in Docker). See more at [Configuring Symfony](https://symfony.com/doc/current/configuration.html#selecting-the-active-environment). |
+| `APP_DEBUG` | Whether to enable debug mode or not. Must be set to `0` in deployment (default in Docker). |
 | `APP_SECRET` | Random, at least 32-chars, at best 64-chars length secret for the application. Must be set in deployment. You may generate it with `openssl rand -hex 32`. |
 | `DATABASE_URL` | Database connection string. Example: `mysql://root:php@127.0.0.1:3306/supla?serverVersion=mariadb-11.7.2&charset=utf8mb4`. |
 | `SUPLA_HOST_ADDRESS` | Host (and possibly port) where SUPLA Cloud is running. E.g. `svr44.supla.org` or `mycloudinstance.local:8080`. |
