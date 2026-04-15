@@ -15,10 +15,10 @@
 
 | Variable | Description |
 |----------|-------------|
-| `APP_ENV` | The application environment. Must be set to `prod` in deployment (default in Docker). See more at [Configuring Symfony](https://symfony.com/doc/current/configuration.html#selecting-the-active-environment). |
-| `APP_DEBUG` | Whether to enable debug mode or not. Must be set to `0` in deployment (default in Docker). |
+| `APP_ENV` | The application environment. Must be set to `prod` in deployment. See more at [Configuring Symfony](https://symfony.com/doc/current/configuration.html#selecting-the-active-environment). |
+| `APP_DEBUG` | Whether to enable debug mode or not. Must be set to `0` in deployment. |
 | `APP_SECRET` | Random, at least 32-chars, at best 64-chars length secret for the application. Must be set in deployment. You may generate it with `openssl rand -hex 32`. |
-| `DATABASE_URL` | Database connection string. Example: `mysql://root:php@127.0.0.1:3306/supla?serverVersion=mariadb-11.7.2&charset=utf8mb4`. |
+| `DATABASE_PASSWORD` | MariaDB database password. |
 | `SUPLA_HOST_ADDRESS` | Host (and possibly port) where SUPLA Cloud is running. E.g. `svr44.supla.org` or `mycloudinstance.local:8080`. |
 | `MAILER_DSN` | Mailer DSN connection string.<br> For Gmail as a transport, use: `gmail://username:password@localhost`<br>For a generic SMTP server, use: `smtp://localhost:25?encryption=&auth_mode=`<br>With username and password, use: `smtp://username:password@localhost:25?encryption=&auth_mode=` |
 | `SUPLA_MAILER_FROM` | From field for emails sent by SUPLA Cloud. |
@@ -28,8 +28,12 @@
 
 | Variable | Default | Description |
 |----------|---------|-------------|
+| `DATABASE_HOST` | supla-db | MariaDB database host. |
+| `DATABASE_PORT` | 3306 | MariaDB database port. |
+| `DATABASE_NAME` | supla | MariaDB database name. |
+| `DATABASE_USER` | supla | MariaDB database user. |
+| `DATABASE_VERSION` | mariadb-11.7.2 | MariaDB database version. |
 | `CORS_ALLOW_ORIGIN` | ^https?://(localhost\|127\.0\.0\.1)(:[0-9]+)?$ | Regex for hosts that should be enabled for CORS requests. |
-| `DATABASE_TSDB_URL` | "" (empty) | Database connection string for TimescaleDB, if used. |
 | `GOOGLE_RECAPTCHA_SITE_KEY` | "" (empty) | Public site key for Google reCAPTCHA. Must be set in deployment if you want to use reCAPTCHA. |
 | `GOOGLE_RECAPTCHA_SECRET` | "" (empty) | Secret key for Google reCAPTCHA. Must be set in deployment if you want to use reCAPTCHA. |
 | `SUPLA_ACCOUNTS_REGISTRATION_ENABLED` | true | Whether accounts registration is enabled or not. Use `true` or `false`. |
@@ -46,6 +50,9 @@
 | `SUPLA_MQTT_BROKER_USERNAME` | "" (empty) | MQTT broker username. |
 | `SUPLA_MQTT_BROKER_PASSWORD` | "" (empty) | MQTT broker password. |
 | `SUPLA_MQTT_BROKER_INTEGRATED_AUTH` | false | Whether to use integrated authentication for MQTT broker. Use `true` or `false`. |
+| `SUPLA_MQTT_BROKER_CLIENT_ID` | "" (empty) | MQTT broker client ID. |
 | `SUPLA_PROTOCOL` | https | Protocol that should be used for web application and API. Must be `http` or `https`. |
 | `SUPLA_REQUIRE_COOKIE_POLICY_ACCEPTANCE` | true | Whether to require cookie policy acceptance. Use `true` or `false`. |
 | `SUPLA_REQUIRE_REGULATIONS_ACCEPTANCE` | true | Whether to require regulations acceptance. Use `true` or `false`. |
+| `DATABASE_TSDB_URL` | "" (empty) | Database connection string for TimescaleDB, if used. |
+| `DATABASE_FOR_LOGS` | mariadb | Which connection to use for storing logs. Use either `mariadb` (default) or `tsdb`. |
