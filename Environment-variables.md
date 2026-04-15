@@ -7,8 +7,7 @@
 | `VOLUME_DATA` | `./var` | Where to store SUPLA Cloud's data. |
 | `PORT_HTTP` | `80` | HTTP port to expose when working in standalone mode. |
 | `PORT_HTTPS` | `443` | HTTPS port to expose when working in standalone mode. |
-| `DB_PASSWORD` | n/a | Database password used for both database initialization during the first run and connection. |
-| `DB_IMAGE` | `mariadb:11.8.2` | Database container to user. |
+| `DB_IMAGE` | `mariadb:12.2.2` | Database container to user. |
 
 
 ## Required variables
@@ -32,7 +31,7 @@
 | `DATABASE_PORT` | 3306 | MariaDB database port. |
 | `DATABASE_NAME` | supla | MariaDB database name. |
 | `DATABASE_USER` | supla | MariaDB database user. |
-| `DATABASE_VERSION` | mariadb-11.7.2 | MariaDB database version. |
+| `DATABASE_VERSION` | mariadb-12.2.2 | MariaDB database version. |
 | `CORS_ALLOW_ORIGIN` | ^https?://(localhost\|127\.0\.0\.1)(:[0-9]+)?$ | Regex for hosts that should be enabled for CORS requests. |
 | `GOOGLE_RECAPTCHA_SITE_KEY` | "" (empty) | Public site key for Google reCAPTCHA. Must be set in deployment if you want to use reCAPTCHA. |
 | `GOOGLE_RECAPTCHA_SECRET` | "" (empty) | Secret key for Google reCAPTCHA. Must be set in deployment if you want to use reCAPTCHA. |
