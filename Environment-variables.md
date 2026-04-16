@@ -7,7 +7,7 @@
 | `VOLUME_DATA` | `./var` | Where to store SUPLA Cloud's data. |
 | `PORT_HTTP` | `80` | HTTP port to expose when working in standalone mode. |
 | `PORT_HTTPS` | `443` | HTTPS port to expose when working in standalone mode. |
-| `DB_IMAGE` | `mariadb:12.2.2` | Database container to user. |
+| `DATABASE_IMAGE` | `mariadb:12.2.2` | Database container to use. |
 
 
 ## Required variables
