@@ -39,6 +39,7 @@
 | `SUPLA_TOKEN_LIFETIME_WEBAPP` | 1200 | Duration in seconds for which access tokens are valid for web applications (the session length). |
 | `SUPLA_ACT_AS_BROKER_CLOUD` | false | Whether the server should work as an official broker. Use `true` or `false`. |
 | `SUPLA_API_RATE_LIMIT_ENABLED` | true | Whether to enable API rate limiting. Use `true` or `false`. |
+| `SUPLA_API_RATE_LIMIT_BLOCKING` | false | Whether to block requests exceeding rate limit (`true`) or only log them (`false`). |
 | `SUPLA_API_RATE_LIMIT_GLOBAL_LIMIT` | 320/60 | Global limit for API requests (if used). Use format `requests/seconds`. |
 | `SUPLA_API_RATE_LIMIT_USER_DEFAULT_LIMIT` | 1000/3600 | Default per-user limit for API requests (if used). Use format `requests/seconds`. |
 | `SUPLA_BRUTE_FORCE_AUTH_PREVENTION_ENABLED` | true | Whether to enable brute force prevention for authentication (blocking user for some time after unsuccessful login attempts). Use `true` or `false`. |
@@ -53,5 +54,6 @@
 | `SUPLA_PROTOCOL` | https | Protocol that should be used for web application and API. Must be `http` or `https`. |
 | `SUPLA_REQUIRE_COOKIE_POLICY_ACCEPTANCE` | true | Whether to require cookie policy acceptance. Use `true` or `false`. |
 | `SUPLA_REQUIRE_REGULATIONS_ACCEPTANCE` | true | Whether to require regulations acceptance. Use `true` or `false`. |
+| `SUPLA_STATE_WEBHOOKS_ONLY_FOR_PUBLIC_APPS` | false | Whether to suport state webhooks only for public apps (`true`) or for all apps (`false`). |
 | `DATABASE_TSDB_URL` | "" (empty) | Database connection string for TimescaleDB, if used. |
 | `DATABASE_FOR_LOGS` | mariadb | Which connection to use for storing logs. Use either `mariadb` (default) or `tsdb`. |
