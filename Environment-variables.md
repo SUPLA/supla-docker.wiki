@@ -2,8 +2,6 @@
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `SUPLA_FIRST_USER_EMAIL` | "" (empty) | E-mail address of the first user that should be created when the SUPLA Cloud starts for the first time. |
-| `SUPLA_FIRST_USER_PASSWORD` | "" (empty) | Password of the first user that should be created when the SUPLA Cloud starts for the first time. |
 | `VOLUME_DATA` | `./var` | Where to store SUPLA Cloud's data. |
 | `PORT_HTTP` | `80` | HTTP port to expose when working in standalone mode. |
 | `PORT_HTTPS` | `443` | HTTPS port to expose when working in standalone mode. |
